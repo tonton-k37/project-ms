@@ -3,7 +3,9 @@ services:
     image: keycloak/keycloak:latest
     ports:
       - 8080:8080
+      - 9000:9000
     environment:
       KC_BOOTSTRAP_ADMIN_USERNAME: admin
       KC_BOOTSTRAP_ADMIN_PASSWORD: password
+      KC_HEALTH_ENABLED: "true"
     command: start-dev
